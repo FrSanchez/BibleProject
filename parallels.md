@@ -38,5 +38,65 @@ In **Luke 1:39–56**, the Visitation intentionally mirrors the structure and wo
 
 | Reference | Oracle / Symbol | Connection to the Nativity |
 | :--- | :--- | :--- |
-| **Numbers 24:17** *(context: 24:15–19)* | Balaam's fourth oracle: a **star** shall come out of Jacob, and a **scepter** shall rise out of Israel. | Understood as a messianic prophecy of a great king (prefigured by David, fulfilled in the Messiah). Early Christian writers and Christmas tradition link the "star" directly to the **Star of Bethlehem** guiding the Magi in **Matthew 2:1–12**. |
+| **Numbers 24:17** *(context: 24:15–19)* | Balaam's fourth oracle: a **star** shall come out of Jacob, and a **scepter** shall rise out of Israel. | Understood as a messianic prophecy of a great king (prefigured by David, fulfilled in the Messiah). Early Christian writers and Christmas tradition link the "star" directly to the **Star of Bethlehem** guiding the Magi in **Matthew 2:1–12**. *(See [`magi.md`](magi.md) for expanded OT connections: Isaiah 60, Psalm 72, 1 Kings 10, and Daniel.)* |
+
+---
+
+## Old Testament Parallel: Mary as the New Eve
+
+**References:** Genesis 3:1–15 and Luke 1:26–38
+
+Early Church Fathers (such as St. Justin Martyr and St. Irenaeus) and the Catechism (CCC 411, 494) highlight Mary's *fiat* at the Annunciation as the reversal of Eve's disobedience:
+
+| Detail | Eve (Genesis 3) | Mary (Luke 1) |
+| :--- | :--- | :--- |
+| **The Messenger** | A **fallen angel** (the serpent) speaks to Eve. | The **archangel Gabriel** is sent by God to Mary. |
+| **The Response** | Disobedience and distrust of God's word. | Faith and obedience: *"Let it be to me according to your word"* (Luke 1:38). |
+| **The Outcome** | Sin and death enter the world; *"the knot of Eve's disobedience"* (St. Irenaeus). | The Savior enters the world; Mary *"unties the knot"* through faith. |
+
+---
+
+## Old Testament Parallel: Barren Mothers & Hannah's Song
+
+**References:** Genesis 17–18; Judges 13; 1 Samuel 1–2 and Luke 1:5–25, 46–56
+
+* **The Annunciation of John the Baptist (Luke 1:5–25):** Zechariah and Elizabeth stand in the line of barren Old Testament couples visited by God to announce a consecrated child—**Abraham and Sarah** (Isaac, Gen 18:10–14), **Manoah and his wife** (Samson, Judg 13:2–5), and **Elkanah and Hannah** (Samuel, 1 Sam 1:19–20).
+* **Hannah's Prayer & Mary's *Magnificat* (1 Sam 2:1–10 / Luke 1:46–55):** Mary's canticle closely echoes Hannah's song of praise after Samuel's birth—both rejoice in God as Savior, who casts down the mighty/proud and lifts up the lowly and hungry.
+
+---
+
+## Old Testament Parallel: Joseph the Dreamer
+
+**References:** Genesis 37–50 and Matthew 1:18–25; 2:13–23
+
+| Detail | Patriarch Joseph (Genesis) | St. Joseph (Matthew) |
+| :--- | :--- | :--- |
+| **Father's Name** | Son of **Jacob** (Gen 37:2–3). | Son of **Jacob** (Matt 1:16). |
+| **Guidance** | Known as a **dreamer** through whom God reveals plans (Gen 37, 40–41). | Receives **four dreams** from an angel guiding and protecting the Holy Family (Matt 1:20; 2:13, 19, 22). |
+| **Refuge in Egypt** | Goes down to **Egypt**, preserving God's family from famine and death (Gen 45:5–7). | Flees to **Egypt** to protect Jesus from Herod's slaughter (Matt 2:13–15). |
+
+---
+
+## Old Testament Parallel: Jesus as the New Moses & the New Exodus
+
+**References:** Exodus 1–4; Hosea 11:1 and Matthew 2:13–23
+
+In **Matthew 2**, the Flight to Egypt and Massacre of the Innocents intentionally cast Jesus as the **New Moses** leading a **New Exodus** (CCC 530):
+
+| Detail | Moses & Israel (Exodus) | Jesus (Matthew 2) |
+| :--- | :--- | :--- |
+| **Slaughter of Infants** | **Pharaoh** orders all newborn Hebrew boys killed (Exod 1:15–22). | **Herod** orders all boys two years old and under in Bethlehem killed (Matt 2:16–18). |
+| **Preserved in / Out of Egypt** | Moses is spared and later flees Egypt; Israel is called out of Egypt. | Jesus is taken to Egypt and returns, fulfilling **Hosea 11:1**: *"Out of Egypt I called my son"* (Matt 2:15). |
+| **Return After Enemies Die** | God tells Moses: *"Go back to Egypt, for **all the men who were seeking your life are dead**"* (Exod 4:19). | The angel tells Joseph: *"Go to the land of Israel, for **those who sought the child's life are dead**"* (Matt 2:20). |
+
+---
+
+## Eucharistic Foreshadowing: The "House of Bread" & the Manger
+
+**References:** Isaiah 1:3; John 6:35, 51 and Luke 2:7
+
+* **Bethlehem (*Beit Lechem*):** Literally means **"House of Bread"** in Hebrew.
+* **The Manger:** Mary lays Jesus in a feeding trough for animals (Luke 2:7), echoing **Isaiah 1:3** (*"The ox knows its owner, and the donkey its master's crib, but Israel does not know"*).
+* **Catholic Takeaway:** Church Fathers (such as St. Gregory Nazianzen and St. Augustine) connect the One born in the *House of Bread* and placed in a *feeding trough* with Christ's own words in **John 6:51**: *"I am the living bread which came down from heaven."*
+
 
