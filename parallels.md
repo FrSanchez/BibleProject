@@ -39,3 +39,4 @@ In **Luke 1:39–56**, the Visitation intentionally mirrors the structure and wo
 | Reference | Oracle / Symbol | Connection to the Nativity |
 | :--- | :--- | :--- |
 | **Numbers 24:17** *(context: 24:15–19)* | Balaam's fourth oracle: a **star** shall come out of Jacob, and a **scepter** shall rise out of Israel. | Understood as a messianic prophecy of a great king (prefigured by David, fulfilled in the Messiah). Early Christian writers and Christmas tradition link the "star" directly to the **Star of Bethlehem** guiding the Magi in **Matthew 2:1–12**. |
+
