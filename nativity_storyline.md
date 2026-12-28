@@ -20,3 +20,18 @@ Because Matthew and Luke emphasize different events—and historians note some t
 | **12** | **Flight to Egypt** | After the Magi leave, an angel appears to Joseph in a dream, warning him to flee to Egypt with the child and his mother because Herod intends to search for the child to kill him. Joseph gets up during the night and takes them to Egypt, where they stay until Herod's death. | Matthew 2:13–15 |
 | **13** | **Massacre of the Innocents** | Realizing he has been outwitted by the Magi, a furious King Herod orders the execution of all boys in Bethlehem and its vicinity who are two years old and under, in accordance with the time he had learned from the Magi. | Matthew 2:16–18 |
 | **14** | **Return to Nazareth** | After Herod's death, an angel appears to Joseph in Egypt, instructing him to return to Israel. Learning that Herod's son Archelaus is reigning in Judea, Joseph is afraid to go there; warned in a dream, he withdraws to the district of Galilee and settles in Nazareth. *(Luke simply records that after fulfilling the law in Jerusalem, they returned to their own town of Nazareth in Galilee.)* | Matthew 2:19–23; Luke 2:39–40 |
+
+---
+
+## Theological Context: Catechism of the Catholic Church (CCC 522–534)
+
+Under *"The Mysteries of Jesus' Infancy and Hidden Life"*, the Catechism focuses on the theological meaning of these events rather than establishing a strict historical chronology. It arranges them in the traditional, thematic order of the Catholic liturgical calendar:
+
+* **Preparations & John the Baptist (CCC 522–524):** God prepared for Christ's coming over centuries through the prophets and covenants. John the Baptist serves as the immediate forerunner who recognizes Christ even from his mother's womb.
+* **The Nativity (CCC 525–526):** Jesus is born in poverty in a humble stable, with simple shepherds as the first witnesses—revealing heaven's glory in humility and inviting believers to become like children.
+* **The Circumcision (CCC 527):** Taking place on the eighth day, this event marks Jesus' incorporation into Abraham's descendants, his submission to the Law, and prefigures Christian Baptism.
+* **The Epiphany / Visit of the Magi (CCC 528):** Celebrated as the manifestation of Jesus as Messiah of Israel and Savior of the world. In the Magi, the Church sees the "first-fruits of the nations" (pagan religions) welcoming salvation.
+* **The Presentation at the Temple (CCC 529):** Shows Jesus to be the firstborn Son who belongs to the Lord, fulfilling the Mosaic Law. Simeon and Anna represent the expectation of Israel welcoming the Savior.
+* **The Flight to Egypt & Massacre of the Innocents (CCC 530):** Reveals the opposition of darkness to the light—showing that Christ's entire life was lived under the sign of persecution. His departure from Egypt recalls the Exodus, presenting him as the definitive liberator of God's people.
+
+*(Note: The Catechism places the Epiphany before the Presentation at the Temple, reflecting the liturgical calendar—Christmas on Dec 25, Epiphany on Jan 6, and the Presentation on Feb 2—rather than making a strict historical claim about the sequence.)*
