@@ -1,0 +1,100 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "kind": "illustration",
+   "file": "P01_magi_stars.jpg",
+   "credit": "AI-generated editorial illustration (Nano Banana)",
+   "license": "Generated for this project",
+   "license_ok": true,
+   "source": "local"
+  },
+  {
+   "id": "P02",
+   "kind": "art",
+   "commons": "File:Bambergmscmisc22fol32v.jpg",
+   "file": "P02_Bambergmscmisc22fol32v.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Bambergmscmisc22fol32v.jpg",
+   "credit": "https://nbn-resolving.org/urn:nbn:de:bvb:22-dtl-0000087146",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "2022-12-17 23:22:14",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "kind": "illustration",
+   "file": "P04_caravan.jpg",
+   "credit": "AI-generated editorial illustration (Nano Banana)",
+   "license": "Generated for this project",
+   "license_ok": true,
+   "source": "local"
+  },
+  {
+   "id": "P05",
+   "kind": "art",
+   "commons": "File:Giuseppe Peroni (Attr.) - Adoration of the Magi.jpg",
+   "file": "P05_Giuseppe_Peroni_Attr_Adoration_of_the_Magi.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Giuseppe_Peroni_(Attr.)_-_Adoration_of_the_Magi.jpg",
+   "credit": "Attributed to Giuseppe Peroni",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "between 1740 and 1776date QS:P571,+1750-00-00T00:00:00Z/7,P1319,+1740-00-00T00:00:00Z/9,P1326,+1776-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "kind": "photo",
+   "commons": "File:Achaemenid coin daric 420BC front.jpg",
+   "file": "P06_Achaemenid_coin_daric_420BC_front.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Achaemenid_coin_daric_420BC_front.jpg",
+   "credit": "Deflim",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "2008-02-09",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "kind": "photo",
+   "commons": "File:Bag of frankincense at Dubai spice souk.jpg",
+   "file": "P07_Bag_of_frankincense_at_Dubai_spice_souk.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Bag_of_frankincense_at_Dubai_spice_souk.jpg",
+   "credit": "Liz Lawley from Rochester, NY",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2005-03-07 08:17",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "kind": "photo",
+   "commons": "File:Frankincense & myrhh.jpg",
+   "file": "P08_Frankincense_myrhh.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Frankincense_%26_myrhh.jpg",
+   "credit": "Sputnikcccp at en.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "27 May 2005 (original upload date)",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "kind": "art",
+   "commons": "File:1550 unknown Flemish artist Anbetung der Heiligen Drei Könige Kloster Strahov Prag anagoria.jpg",
+   "file": "P09_1550_unknown_Flemish_artist_Anbetung_der_Heilige.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:1550_unknown_Flemish_artist_Anbetung_der_Heiligen_Drei_K%C3%B6nige_Kloster_Strahov_Prag_anagoria.jpg",
+   "credit": "unknown Flemish artist",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1550date QS:P571,+1550-00-00T00:00:00Z/9",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "R01: Daniel 2:48 Septuagint excerpt",
+  "R02: Micah 5:2 Bethlehem prophecy clipping",
+  "R03: Isaiah 60:6 & Psalm 72:15 scroll card"
+ ]
+}

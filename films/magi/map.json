@@ -1,0 +1,16 @@
+{
+  "maps": [
+    {
+      "name": "mideast",
+      "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+      "object": "countries",
+      "projection": {"type": "equirect", "lon0": 39, "lat0": 32},
+      "drop": ["Antarctica"],
+      "places": {
+        "Babylon": [32.54, 44.42],
+        "Jerusalem": [31.78, 35.21],
+        "Bethlehem": [31.70, 35.20]
+      }
+    }
+  ]
+}

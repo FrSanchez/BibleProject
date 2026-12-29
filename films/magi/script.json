@@ -1,0 +1,223 @@
+{
+  "title": "Who Were the Magi?",
+  "takes": [
+    {
+      "take": "T01_cold_open",
+      "lines": [
+        {
+          "id": 1,
+          "text": "The Bible never says there were three kings.",
+          "spoken": "The Bible never says there were three kings.",
+          "hero": "bold title card questioning the three kings myth",
+          "typed": "MATTHEW 2 · THE MAGI"
+        },
+        {
+          "id": 2,
+          "text": "Matthew calls them magoi: scholars from the East following a star.",
+          "spoken": "Matthew calls them magoi: scholars from the East following a star.",
+          "hero": "generated illustration of Eastern astronomers watching a bright star",
+          "typed": "MAGOI · WISE MEN FROM THE EAST"
+        },
+        {
+          "id": 3,
+          "text": "So how did pagan astronomers know to look for Israel's king?",
+          "spoken": "So how did pagan astronomers know to look for Israel's king?",
+          "hero": "question card framing the Old Testament mystery",
+          "typed": "WHO WERE THE MAGI?",
+          "gap_after": 0.9
+        }
+      ]
+    },
+    {
+      "take": "T02_old_testament_roots",
+      "lines": [
+        {
+          "id": 4,
+          "text": "Six centuries earlier, Jewish exiles carried Scripture into Babylon.",
+          "spoken": "Six centuries earlier, Jewish exiles carried Scripture into Babylon.",
+          "hero": "map pin on Babylon",
+          "typed": "BABYLON · 6TH CENTURY BC"
+        },
+        {
+          "id": 5,
+          "text": "In the Greek Book of Daniel, Babylonian sages are literally called magoi.",
+          "spoken": "In the Greek Book of Daniel, Babylonian sages are literally called magoi.",
+          "hero": "recreated Septuagint scroll clipping of Daniel",
+          "typed": "DANIEL 2:48 · CHIEF OF THE MAGOI"
+        },
+        {
+          "id": 6,
+          "text": "Daniel became their chief, passing down prophecies of a coming Messiah.",
+          "spoken": "Daniel became their chief, passing down prophecies of a coming Messiah.",
+          "hero": "public-domain art of Daniel in Babylon",
+          "typed": "DANIEL 9 · MESSIANIC TIMELINE"
+        },
+        {
+          "id": 7,
+          "text": "Even older, an Eastern seer named Balaam foretold a star from Jacob.",
+          "spoken": "Even older, an Eastern seer named Balaam foretold a star from Jacob.",
+          "hero": "scripture card for Numbers 24:17",
+          "typed": "NUMBERS 24:17 · STAR OUT OF JACOB",
+          "gap_after": 0.9
+        }
+      ]
+    },
+    {
+      "take": "T03_journey_and_contrast",
+      "lines": [
+        {
+          "id": 8,
+          "text": "Centuries later, when that star rose, Eastern sages set out west.",
+          "spoken": "Centuries later, when that star rose, Eastern sages set out west.",
+          "hero": "map route drawing westward from Babylon",
+          "typed": "THE JOURNEY WEST"
+        },
+        {
+          "id": 9,
+          "text": "They reached Jerusalem asking Herod where the newborn king was.",
+          "spoken": "They reached Jerusalem asking Herod where the newborn king was.",
+          "hero": "map pin on Jerusalem with Herod card",
+          "typed": "JERUSALEM · HEROD'S COURT"
+        },
+        {
+          "id": 10,
+          "text": "Herod's priests knew the prophecy: Bethlehem, six miles south.",
+          "spoken": "Herod's priests knew the prophecy: Bethlehem, six miles south.",
+          "hero": "Micah 5:2 scroll clipping with red string to Bethlehem",
+          "typed": "MICAH 5:2 · BETHLEHEM"
+        },
+        {
+          "id": 11,
+          "text": "Yet the experts stayed behind, while Gentile outsiders kept walking.",
+          "spoken": "Yet the experts stayed behind, while Gentile outsiders kept walking.",
+          "hero": "generated illustration of the caravan continuing toward Bethlehem",
+          "typed": "OUTSIDERS PRESS ON",
+          "gap_after": 0.9
+        }
+      ]
+    },
+    {
+      "take": "T04_three_gifts",
+      "lines": [
+        {
+          "id": 12,
+          "text": "In Bethlehem, they entered a house and fell down in worship.",
+          "spoken": "In Bethlehem, they entered a house and fell down in worship.",
+          "hero": "public-domain Adoration of the Magi painting",
+          "typed": "MATTHEW 2:11 · IN A HOUSE"
+        },
+        {
+          "id": 13,
+          "text": "Isaiah and Psalm seventy-two had pictured nations bringing gold and frankincense.",
+          "spoken": "Isaiah and Psalm seventy two had pictured nations bringing gold and frankincense.",
+          "hero": "recreated Isaiah 60:6 and Psalm 72:15 card",
+          "typed": "ISAIAH 60:6 · PSALM 72:15"
+        },
+        {
+          "id": 14,
+          "text": "Gold honored a king—echoing the Queen of Sheba before Solomon.",
+          "spoken": "Gold honored a king, echoing the Queen of Sheba before Solomon.",
+          "hero": "gold artifact print with 1 Kings 10:2 tag",
+          "typed": "GOLD · ROYALTY"
+        },
+        {
+          "id": 15,
+          "text": "Frankincense rose in the Temple, honoring the child as God himself.",
+          "spoken": "Frankincense rose in the Temple, honoring the child as God himself.",
+          "hero": "frankincense resin print with Exodus 30:34 tag",
+          "typed": "FRANKINCENSE · DIVINITY"
+        },
+        {
+          "id": 16,
+          "text": "Then Matthew adds a third gift Isaiah never mentioned: myrrh.",
+          "spoken": "Then Matthew adds a third gift Isaiah never mentioned: myrrh.",
+          "hero": "myrrh vessel print with highlight stamp",
+          "typed": "THE THIRD GIFT · MYRRH"
+        },
+        {
+          "id": 17,
+          "text": "Myrrh was a burial spice, pointing straight from the crib to the Cross.",
+          "spoken": "Myrrh was a burial spice, pointing straight from the crib to the Cross.",
+          "hero": "red string linking myrrh to John 19:39 burial spice card",
+          "typed": "JOHN 19:39 · BURIAL SPICE"
+        },
+        {
+          "id": 18,
+          "text": "Together, their gifts confessed who Jesus is: King, God, and mortal Savior.",
+          "spoken": "Together, their gifts confessed who Jesus is: King, God, and mortal Savior.",
+          "hero": "three-part summary card linking Gold, Frankincense, and Myrrh",
+          "typed": "KING · GOD · SAVIOR",
+          "gap_after": 1.0
+        }
+      ]
+    },
+    {
+      "take": "T05_tradition_and_epiphany",
+      "lines": [
+        {
+          "id": 19,
+          "text": "Only centuries later did tradition infer three kings from the three gifts.",
+          "spoken": "Only centuries later did tradition infer three kings from the three gifts.",
+          "hero": "public-domain Three Kings artwork",
+          "typed": "LATER TRADITION · THREE KINGS"
+        },
+        {
+          "id": 20,
+          "text": "Christian art eventually named them Caspar, Melchior, and Balthazar.",
+          "spoken": "Christian art eventually named them Caspar, Melchior, and Balthazar.",
+          "hero": "medieval manuscript detail naming the three Magi",
+          "typed": "CASPAR · MELCHIOR · BALTHAZAR"
+        },
+        {
+          "id": 21,
+          "text": "And in them, the Catholic Church celebrates the feast of Epiphany.",
+          "spoken": "And in them, the Catholic Church celebrates the feast of Epiphany.",
+          "hero": "CCC 528 Epiphany callout card",
+          "typed": "EPIPHANY · CCC 528"
+        },
+        {
+          "id": 22,
+          "text": "They are the first-fruits of every nation—pagan wisdom kneeling before Christ.",
+          "spoken": "They are the first fruits of every nation, pagan wisdom kneeling before Christ.",
+          "hero": "highlight card on CCC 528 first-fruits of the nations",
+          "typed": "FIRST-FRUITS OF THE NATIONS",
+          "gap_after": 0.9
+        }
+      ]
+    },
+    {
+      "take": "T06_close",
+      "lines": [
+        {
+          "id": 23,
+          "text": "Warned in a dream not to return to Herod, they went home another way.",
+          "spoken": "Warned in a dream not to return to Herod, they went home another way.",
+          "hero": "map route curving south away from Jerusalem",
+          "typed": "MATTHEW 2:12 · ANOTHER WAY"
+        },
+        {
+          "id": 24,
+          "text": "Because once you kneel before the Light of the World, you never go back the same.",
+          "spoken": "Because once you kneel before the Light of the World, you never go back the same.",
+          "hero": "full-board pull-back of the Magi story",
+          "typed": "CHANGED BY WHAT THEY FOUND",
+          "gap_after": 1.5
+        }
+      ]
+    }
+  ],
+  "fact_notes": [
+    "Matthew 2:1-12 calls the visitors magoi (wise men/astrologers from the east) and does not state their number, names, or royal status.",
+    "Greek Septuagint (LXX) of Daniel 2:2, 2:27, 4:7, 5:11 uses magoi for Babylonian sages; Daniel 2:48 / 5:11 names Daniel chief over them.",
+    "Numbers 23:7 & 24:17: Balaam from the eastern mountains prophesies a star out of Jacob and scepter out of Israel.",
+    "Micah 5:2 cited in Matthew 2:5-6 pinpoints Bethlehem (about 6 miles south of Jerusalem).",
+    "Matthew 2:11 states the Magi entered a house (oikian) and offered gold, frankincense, and myrrh.",
+    "Isaiah 60:6 & Psalm 72:10-15 (71 LXX) foretell kings/nations bringing gold and frankincense.",
+    "1 Kings 10:1-13: Queen of Sheba brings gold and spices to Solomon; Jesus calls himself greater than Solomon in Matthew 12:42.",
+    "Exodus 30:34-38: frankincense used in Temple incense offerings.",
+    "John 19:39 notes myrrh used as a burial spice for Jesus.",
+    "St. Irenaeus (Against Heresies 3.9.2) and St. Leo the Great interpret gold (king), frankincense (God), and myrrh (mortal/burial) as a confession of Christ's identity.",
+    "Catechism of the Catholic Church (CCC 528): Epiphany manifests Jesus as Messiah of Israel and Savior of the world; Magi as first-fruits of the nations.",
+    "Names Caspar, Melchior, Balthazar and the count of three kings belong to later Christian tradition (around 6th-8th centuries), inferred from the three gifts and Psalm 72 / Isaiah 60."
+  ]
+}
